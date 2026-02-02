@@ -33,7 +33,7 @@ public class MovieManagerApp {
                     try {
                         controller.setMovieDetails();
                     }catch (NoSuchMovieFoundException e){
-                        e.getMessage();
+                        System.out.println(e.getMessage());
                     }
                     break;
                 case 7:

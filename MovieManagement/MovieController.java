@@ -36,6 +36,7 @@ public class MovieController {
     public void setMovieDetails() throws NoSuchMovieFoundException {
         System.out.print("Enter Id: ");
         int id=scanner.nextInt();
+        scanner.nextLine();
 
         Movie movie=getMovieById(id);
         if(movie==null){
@@ -46,6 +47,7 @@ public class MovieController {
 
         System.out.print("Enter Year: ");
         int year=scanner.nextInt();
+        scanner.nextLine();
 
         System.out.print("Enter Genre: ");
         String genre=scanner.nextLine();
